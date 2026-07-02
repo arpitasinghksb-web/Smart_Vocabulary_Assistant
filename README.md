@@ -178,20 +178,3 @@ Feel free to fork the repository, improve the project, and submit a pull request
 
 ---
 
-##  License
-
-This project is licensed under the MIT License.
-
----
-
-##  Author
-
-**Arpita Singh**
-
-GitHub: https://github.com/your-username
-
-LinkedIn: https://linkedin.com/in/your-linkedin
-
----
-
- If you found this project useful, consider giving it a star!

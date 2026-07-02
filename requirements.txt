@@ -1,0 +1,6 @@
+Streamlit
+pandas 
+numpy
+nltk
+regex
+PyPDF2k
