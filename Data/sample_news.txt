@@ -1,0 +1,2 @@
+Researchers have developed a new artificial intelligence model capable of detecting early signs of heart disease from medical images. 
+The model achieved remarkable accuracy during clinical trials and is expected to assist doctors in making faster and more reliable diagnoses.

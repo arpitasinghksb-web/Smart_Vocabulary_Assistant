@@ -1,0 +1,2 @@
+Artificial Intelligence (AI) is transforming industries by automating repetitive tasks, improving decision-making, and enabling innovative applications. 
+Machine learning, a subset of AI, allows computers to learn patterns from data and make predictions without being explicitly programmed. AI is widely used in healthcare, finance, education, transportation, and cybersecurity.
